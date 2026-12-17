@@ -14,10 +14,10 @@ Usar IA generativa como apoio à identificação e análise qualitativa de risco
 
 ## Organização
 
-- [`riscos/identificacao.md`](riscos/identificacao.md): riscos e condições de ocorrência.
-- [`riscos/analise.md`](riscos/analise.md): impactos, fatores condicionantes e prioridades preliminares.
-- [`riscos/estrategias.md`](riscos/estrategias.md): respostas propostas e justificativas.
-- [`comunicacao/stakeholders.md`](comunicacao/stakeholders.md): comunicado de status para público não técnico.
+- [`risks/identification.md`](risks/identification.md): riscos e condições de ocorrência.
+- [`risks/analysis.md`](risks/analysis.md): impactos, fatores condicionantes e prioridades preliminares.
+- [`risks/strategies.md`](risks/strategies.md): respostas propostas e justificativas.
+- [`communication/stakeholders.md`](communication/stakeholders.md): comunicado de status para público não técnico.
 
 ## Uso da IA e cuidados
 
