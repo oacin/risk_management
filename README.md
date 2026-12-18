@@ -1,5 +1,7 @@
 # Gestão de riscos com IA generativa
 
+*Autor: Nicollas de Oliveira — Dezembro de 2026*
+
 ## Contexto
 
 Atividade prática da Unidade 3 do curso **Gerência de Projetos de Software Apoiada por Inteligência Artificial Generativa**.

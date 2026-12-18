@@ -2,6 +2,8 @@
 
 As classificações são **preliminares** e servem apenas para orientar a discussão. Não há dados suficientes para calcular probabilidades ou estimar dias de atraso.
 
+**Escala qualitativa:** probabilidade — baixa, média, alta; impacto — baixo, médio, alto. A combinação das duas dimensões orienta a priorização preliminar.
+
 | ID | Impactos possíveis | Fatores que influenciam a ocorrência | Probabilidade preliminar | Impacto preliminar |
 |---|---|---|---|---|
 | R1 | Bloqueio de funcionalidades, retrabalho e atraso na entrega | Dependência de API externa, documentação incompleta, mudanças recentes e criticidade da integração | Alta | Alto |

@@ -2,13 +2,13 @@
 
 As ações propostas são recomendações para o exercício, não decisões já aprovadas.
 
-| Risco | Estratégia | Ações propostas | Justificativa |
-|---|---|---|---|
-| R1 — Integração externa | **Mitigar** | Reproduzir e registrar falhas; alinhar com o responsável pela API; obter contrato/documentação atualizados; criar testes de contrato e integração; avaliar mocks temporários para desenvolvimento. | A integração é crítica, então ignorar o problema não é viável. Mocks ajudam a avançar, mas não substituem validação real com a API. |
-| R2 — Mudanças de requisitos | **Mitigar** | Formalizar as novas regras, avaliar impacto técnico e de testes, priorizar mudanças com stakeholders e atualizar backlog e critérios de aceite. | Reduz retrabalho causado por interpretações diferentes e mudanças sem análise de impacto. |
-| R3 — Prazos | **Mitigar** | Reestimar o trabalho pendente com a equipe, explicitar dependências, revisar prioridades e renegociar datas ou escopo se necessário. | Um prazo só deve ser assumido com base na capacidade real e no esforço restante. |
-| R4 — Qualidade | **Mitigar** | Priorizar testes dos fluxos críticos de agendamento e integração; incluir regressão nas mudanças; definir critérios mínimos para liberar a entrega. | Evita que a pressão por prazo esconda defeitos relevantes. |
-| R5 — Desalinhamento | **Mitigar** | Manter registro de decisões e responsáveis, comunicar mudanças de prioridade e realizar alinhamentos curtos e periódicos. | Facilita decisões consistentes e reduz expectativas conflitantes. |
+| Risco | Estratégia | Ações propostas | Responsável | Quando/Gatilho | Justificativa |
+|---|---|---|---|---|---|
+| R1 — Integração externa | **Mitigar** | Reproduzir e registrar falhas; alinhar com o responsável pela API; obter contrato/documentação atualizados; criar testes de contrato e integração; avaliar mocks temporários para desenvolvimento. | Responsável técnico pela integração + fornecedor da API | Imediato, antes de novas entregas | A integração é crítica, então ignorar o problema não é viável. Mocks ajudam a avançar, mas não substituem validação real com a API. |
+| R2 — Mudanças de requisitos | **Mitigar** | Formalizar as novas regras, avaliar impacto técnico e de testes, priorizar mudanças com stakeholders e atualizar backlog e critérios de aceite. | Product owner + equipe técnica | A cada solicitação de mudança | Reduz retrabalho causado por interpretações diferentes e mudanças sem análise de impacto. |
+| R3 — Prazos | **Mitigar** | Reestimar o trabalho pendente com a equipe, explicitar dependências, revisar prioridades e renegociar datas ou escopo se necessário. | Gerente de projeto + equipe | Antes de confirmar novas datas | Um prazo só deve ser assumido com base na capacidade real e no esforço restante. |
+| R4 — Qualidade | **Mitigar** | Priorizar testes dos fluxos críticos de agendamento e integração; incluir regressão nas mudanças; definir critérios mínimos para liberar a entrega. | QA/tester + equipe | Antes de cada liberação | Evita que a pressão por prazo esconda defeitos relevantes. |
+| R5 — Desalinhamento | **Mitigar** | Manter registro de decisões e responsáveis, comunicar mudanças de prioridade e realizar alinhamentos curtos e periódicos. | Gerente de projeto + stakeholders | Contínuo, em alinhamentos periódicos | Facilita decisões consistentes e reduz expectativas conflitantes. |
 
 ## Estratégia mais importante
 
