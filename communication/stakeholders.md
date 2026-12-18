@@ -8,7 +8,7 @@ O principal risco está na integração com o sistema externo de prontuários, q
 
 Também recebemos solicitações de mudanças nas regras de agendamento. Essas alterações podem gerar retrabalho e, somadas ao aumento da carga de trabalho relatado pela equipe, pressionar o cronograma inicial.
 
-**Ações propostas:**
+**Ações em andamento:**
 - Investigar e registrar os problemas da integração, buscando alinhamento com o responsável pela API.
 - Revisar o impacto das novas regras no escopo, nos testes e no esforço restante.
 - Reavaliar prioridades e estimativas com a equipe antes de confirmar novas datas.
